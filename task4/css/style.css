@@ -1,0 +1,236 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #FFF8F0;
+    color: #333;
+    font-family: 'Kanit', sans-serif;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+    font-size: 20px;
+}
+
+/* Header & Navbar */
+header {
+    background-color: #ff4d00;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    margin: 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+}
+
+.logo a {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: gold;
+    opacity: 0.8;
+}
+
+/* Menu Items */
+.menu-items {
+    width: 90%;
+    margin: 80px auto 10px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.menu-item {
+    background: white;
+    width: 320px;
+    height: 420px;
+    margin-bottom: 2rem;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0px 15px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    position: relative;
+}
+
+.menu-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 90px;
+    height: 90px;
+    background-color: #ff4d00;
+    border-radius: 0 0 100% 0;
+    z-index: 1;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+}
+
+.menu-item img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 7px solid #ff4d00;
+    display: block;
+    margin: 25px auto;
+}
+
+.item-info {
+    padding: 0 14px;
+}
+
+.item-info header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+}
+
+.burger-name {
+    text-align: center;
+    color: #333333;
+    font-weight: bold;
+}
+
+.item-text {
+    color: #333333;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Buttons */
+.buttons {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.Add-btn {
+    background: #ff4d00;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    width: auto;
+    transition: all 0.3s ease;
+    margin-right: 160px;
+    margin-left: 10px;
+}
+
+.Add-btn:hover {
+    background: #ff4d00;
+}
+
+.heart-icon i {
+    margin-right: 15px;
+    color: #ff4d00;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    font-size: 25px; 
+}
+
+.heart-icon i:hover {
+    transform: scale(1.6);
+}
+
+/* Footer */
+footer {
+    background-color: #222222;
+    height: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px;
+    flex-wrap: wrap;
+}
+
+.footer-section p {
+    color: white;
+    font-weight: bold;
+    display: flex;
+    align-content: center;
+    padding: 7px;
+}
+
+footer h4, 
+footer h3 {
+    color: #ff4d00;
+    margin-bottom: 20px;
+}
+
+footer i {
+    margin-right: 170px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+/* Follow Icons */
+.follow-icons {
+    margin-right: 850px;
+}
+
+.follow-icons i {
+    margin-right: 15px;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.follow-icons i:hover {
+    color: #ff4d00;
+}
